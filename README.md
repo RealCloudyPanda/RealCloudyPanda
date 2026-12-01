@@ -1,4 +1,4 @@
-# Hello Pandas
+# Hello
 
 Part-time SWE, full-time panda. Small panda, big curiosity.
 
